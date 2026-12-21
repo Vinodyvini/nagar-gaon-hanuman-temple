@@ -4,887 +4,255 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vinod Yadav's Portfolio</title>
-    <link rel="stylesheet" href="style.css?v=2">
+    <title>Nagar Gaon Hanuman Temple</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <header>
-        <h1>Vinod Yadav</h1>
-        <p>Full Stack Developer | Unity 3D Developer | CAD-VR System Engineer | yvini93@gmail.com | 7738379633</p>
-    </header>
 
-    <section id="about">
-        <h2>About Me</h2>
-        <p>Aspiring Software Engineer with expertise in full-stack development, cloud computing, and AR/VR technologies.
-        </p>
-    </section>
-
-    <section id="skills">
-        <h2>Skills</h2>
-        <ul>
-            <li><strong>Front-end:</strong>Angular framework, JavaScript, TypeScript, React JS, HTML/CSS, Bootstrap, Tailwind CSS, Axios, WXT Framework,
-                Chrome extension, API design</li>
-            <li><strong>Back-end:</strong>Laravel,PHP framework, Java, Spring Boot, Spring MVC, C#, .NET Core, .NET MVC, MySQL, C, Python, Version Control(Git),
-                 OOP, Hibernate, RESTful web services, Problem-Solving and Debugging Skills.</li>
-            <li><strong>Cloud/DevOps:</strong> AWS (EC2, S3, IAM, Load Balancer, Auto Scaling), Docker, AWS CLI, vpc, Dynamodb, AWS
-                Elastic Beanstalk</li>
-            <li><strong>AR/VR Development:</strong> Unity, Vuforia, Oculus Integration, Techviz, Exxar, Kinect</li>
-            <li><strong>CAD Software:</strong> Solidworks, AutoCAD, CATIA, NX CAD, Creo, Hypermesh, Inventor</li>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-brand">🚩 Nagar Gaon Hanuman Temple</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#timings">Timings</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
         </ul>
+        <div class="hamburger" id="hamburger">&#9776;</div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>🙏 जय श्री हनुमान 🙏</h1>
+            <h2>Nagar Gaon Hanuman Temple</h2>
+            <p>A sacred place of devotion, peace, and blessings</p>
+            <a href="#timings" class="btn-primary">View Temple Timings</a>
+        </div>
     </section>
 
-    <section id="projects">
-        <h2>Projects</h2>
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2 class="section-title">About the Temple</h2>
+        <div class="about-grid">
+            <div class="about-card">
+                <span class="icon">🛕</span>
+                <h3>Our Temple</h3>
+                <p>Nagar Gaon Hanuman Temple is a revered place of worship dedicated to Lord Hanuman — the symbol of strength, devotion, and selfless service. The temple serves as a spiritual center for the local community.</p>
+            </div>
+            <div class="about-card">
+                <span class="icon">🙏</span>
+                <h3>Our Deity</h3>
+                <p>Lord Hanuman, the devoted disciple of Lord Ram, is worshipped here with great faith. Devotees believe that sincere prayers to Lord Hanuman bring courage, protection, and blessings.</p>
+            </div>
+            <div class="about-card">
+                <span class="icon">🌸</span>
+                <h3>Our Mission</h3>
+                <p>To provide a peaceful and welcoming environment for all devotees to offer prayers, participate in religious activities, and experience the divine blessings of Lord Hanuman.</p>
+            </div>
+        </div>
+    </section>
 
-        <div class="project kanishka-project">
-            <h3>🏢 Enterprise Projects at Kanishka Software Pvt. Ltd.</h3>
-            <p class="project-company-tag">Professional Work | Full Stack Developer | Jan 2025 – Nov 2026</p>
-
-            <div class="sub-project">
-                <h4>1. Bluorbit One App</h4>
-                <p><strong>Technology:</strong> Laravel, MySQL, React</p>
-                <p><strong>Role:</strong> <span class="badge-lead">Team Lead – Leading a 10-member development team</span></p>
-                <p>
-                    Led a 10-member team to build a comprehensive multi-tenant enterprise platform from the ground up.
-                    Bluorbit One App is an all-in-one organizational suite featuring multiple integrated applications
-                    designed to streamline operations and enable data-driven decision making for fast and smart organizational growth.
-                </p>
+    <!-- Temple Timings Section -->
+    <section id="timings" class="section section-alt">
+        <h2 class="section-title">Temple Timings</h2>
+        <div class="timings-grid">
+            <div class="timing-card">
+                <h3>🌅 Morning</h3>
+                <p class="time">5:00 AM – 12:00 PM</p>
                 <ul>
-                    <li>Led end-to-end development as Team Lead, coordinating a 10-member developer team across frontend and backend.</li>
-                    <li>Multi-tenant architecture with company-based data isolation for secure, scalable SaaS deployment.</li>
-                    <li>Ticket lifecycle management with status tracking, assignment and escalation workflows.</li>
-                    <li>Food ordering module with menu management, order placement and real-time order tracking.</li>
-                    <li>Visitor management system with check-in/check-out, host notifications and visitor logs.</li>
-                    <li>Auditing app for compliance tracking and activity monitoring.</li>
-                    <li>Role-Based Access Control (RBAC) for granular, secure module access per company and role.</li>
-                    <li>Interactive dashboards and reporting for data-driven organizational decision making.</li>
-                    <li>Mobile APIs for seamless cross-platform integration with mobile clients.</li>
+                    <li>5:00 AM – Mangala Aarti</li>
+                    <li>6:00 AM – Abhishek Puja</li>
+                    <li>8:00 AM – Morning Aarti</li>
+                    <li>12:00 PM – Madhyan Aarti</li>
                 </ul>
             </div>
-
-            <div class="sub-project">
-                <h4>2. Enterprise Helpdesk SaaS</h4>
-                <p><strong>Technology:</strong> Laravel, MySQL, Angular</p>
-                <p>
-                    Built a multi-tenant helpdesk platform for enterprise-level support management with full ticket
-                    lifecycle management, role-based access, and company-based data isolation.
-                </p>
+            <div class="timing-card">
+                <h3>🌇 Evening</h3>
+                <p class="time">4:00 PM – 9:00 PM</p>
                 <ul>
-                    <li>Ticket lifecycle management: create, assign, escalate, resolve and close.</li>
-                    <li>RBAC with granular permission control per company and role.</li>
-                    <li>Interactive dashboards and detailed reporting for support analytics.</li>
-                    <li>Mobile APIs for seamless integration with mobile clients.</li>
-                    <li>Company-based data isolation ensuring multi-tenant security.</li>
+                    <li>4:00 PM – Temple Opens</li>
+                    <li>6:00 PM – Sandhya Aarti</li>
+                    <li>7:00 PM – Hanuman Chalisa</li>
+                    <li>9:00 PM – Shayan Aarti</li>
                 </ul>
             </div>
-
-            <div class="sub-project">
-                <h4>3. Attendance &amp; HRMS</h4>
-                <p><strong>Technology:</strong> Laravel, MySQL</p>
-                <p>
-                    Developed a comprehensive HR and attendance management system with optimized backend APIs
-                    for enterprise workforce management.
-                </p>
+            <div class="timing-card highlight">
+                <h3>📅 Special Days</h3>
+                <p class="time">Tuesday & Saturday</p>
                 <ul>
-                    <li>Attendance tracking with real-time check-in/check-out.</li>
-                    <li>Leave management with approval workflows.</li>
-                    <li>Holiday calendar management.</li>
-                    <li>Payroll processing and salary computation.</li>
-                    <li>Attendance regularization for corrections and adjustments.</li>
-                    <li>Data exports and detailed reporting for HR analytics.</li>
+                    <li>Extended darshan hours</li>
+                    <li>Special Hanuman Puja</li>
+                    <li>Prasad distribution</li>
+                    <li>Bhajan & Kirtan</li>
                 </ul>
             </div>
+        </div>
+    </section>
 
-            <div class="sub-project">
-                <h4>4. Qualus – Audit &amp; Compliance</h4>
-                <p><strong>Technology:</strong> Angular</p>
-                <p>
-                    Enhanced an enterprise audit and compliance platform with advanced workflow management,
-                    compliance tracking and REST API integrations.
-                </p>
-                <ul>
-                    <li>Enhanced audit workflows for structured compliance processes.</li>
-                    <li>Compliance tracking with status monitoring and alerts.</li>
-                    <li>CAPA (Corrective and Preventive Action) features for issue resolution.</li>
-                    <li>Interactive dashboards and reporting for audit insights.</li>
-                    <li>REST API integrations for third-party system connectivity.</li>
-                </ul>
-            </div>
-
-            <div class="sub-project">
-                <h4>5. VVM – Vidyarthi Vigyan Manthan (Full Website, Start to End)</h4>
-                <p><strong>Technology:</strong> Angular</p>
-                <p><strong>Role:</strong> <span class="badge-lead">Team Lead &amp; Lead Angular Developer – Leading a 12-member development team</span></p>
-                <p>
-                    Led a 12-member development team to design and build the complete VVM (Vidyarthi Vigyan Manthan) website
-                    from scratch — a national-level science talent search examination platform. The platform successfully
-                    conducted exams for <strong>2+ lakh students across India</strong> and approximately
-                    <strong>1 lakh students across 7 GCC countries</strong> including Qatar, Dubai, Oman and others.
-                </p>
-                <ul>
-                    <li>Led the entire project as Team Lead and primary Angular developer, building the full website end-to-end with a 12-member team.</li>
-                    <li>Dedicated login portals for multiple user roles: <strong>Students, Schools, State Coordinators</strong> and <strong>Admin</strong> — each with tailored dashboards and access control.</li>
-                    <li>Student registration and profile management with school-level and state-level coordination.</li>
-                    <li>Online exam conduction module with secure exam delivery and real-time monitoring.</li>
-                    <li>Result management system with automated result computation, publishing and download.</li>
-                    <li>Admin dashboard for managing exams, users, schools, states and GCC country coordinators.</li>
-                    <li>State Coordinator panel for overseeing registrations, exam schedules and results within their region.</li>
-                    <li>School portal for student enrollment, admit card generation and result access.</li>
-                    <li>Scalable architecture to handle 3+ lakh concurrent users across India and 7 GCC countries (Qatar, Dubai, Oman, Kuwait, Bahrain, Saudi Arabia, UAE).</li>
-                    <li>REST API integrations with backend services for all exam, result and user management operations.</li>
-                    <li>Responsive design ensuring accessibility across devices for students in diverse geographies.</li>
-                </ul>
-                <p class="impact-stat">
-                    🌍 <strong>Impact:</strong> 2+ lakh students examined across India &nbsp;|&nbsp;
-                    🏆 ~1 lakh students examined across 7 GCC countries (Qatar, Dubai, Oman &amp; more)
-                </p>
-            </div>
-
-            <div class="sub-project">
-                <h4>6. Society Management System</h4>
-                <p><strong>Technology:</strong> Laravel, Angular</p>
-                <p>
-                    Developed a full-featured society management platform for residential communities with secure
-                    APIs and comprehensive dashboard features.
-                </p>
-                <ul>
-                    <li>Resident management with profile and unit tracking.</li>
-                    <li>Visitor management with entry/exit logs.</li>
-                    <li>Complaint management with status tracking and resolution workflows.</li>
-                    <li>Maintenance request and billing management.</li>
-                    <li>Notice board for community announcements.</li>
-                    <li>Secure APIs and role-based dashboard features.</li>
-                </ul>
-            </div>
-
-            <div class="sub-project">
-                <h4>7. Advanced Dashboards (Angular &amp; Laravel)</h4>
-                <p><strong>Technology:</strong> Angular, Laravel, MySQL, ApexCharts, PrimeNG, Metronic, Tailwind CSS</p>
-                <p>
-                    Designed and developed advanced, data-rich dashboards across multiple enterprise platforms including
-                    Attendance &amp; HRMS, GSPG (Grab Scan Go), Qualus Audit &amp; Compliance and Foodisoft.
-                    These dashboards provide real-time analytics, KPI tracking and actionable insights for business decision making.
-                </p>
-                <ul>
-                    <li><strong>Attendance Dashboard:</strong> Real-time attendance analytics, leave summaries, regularization stats, payroll KPIs and department-wise reports.</li>
-                    <li><strong>GSPG – Grab Scan Go Dashboard:</strong> Scan activity tracking, order analytics, product performance metrics and live operational data.</li>
-                    <li><strong>Qualus Dashboard:</strong> Audit completion rates, compliance status, CAPA tracking, risk metrics and workflow progress indicators.</li>
-                    <li><strong>Foodisoft Dashboard:</strong> Food order analytics, menu performance, revenue tracking, outlet-wise reports and customer insights.</li>
-                    <li>Built with ApexCharts for interactive charts, PrimeNG components and Metronic UI framework.</li>
-                    <li>Integrated with Laravel REST APIs for real-time data fetching and dynamic rendering.</li>
-                    <li>Responsive layouts optimized for desktop and tablet views.</li>
-                </ul>
-
-                <p><strong>Dashboard Screenshots:</strong></p>
-                <div class="dashboard-gallery">
-                    <div class="gallery-item">
-                        <img src="images/dashboard1.png" alt="Advanced Dashboard Screenshot 1" class="gallery-img">
-                        <p class="gallery-caption">Attendance Dashboard</p>
-                    </div>
-                    <div class="gallery-item">
-                        <img src="images/dashboard2.png" alt="Advanced Dashboard Screenshot 2" class="gallery-img">
-                        <p class="gallery-caption">GSPG – Grab Scan Go Dashboard</p>
-                    </div>
-                    <div class="gallery-item">
-                        <img src="images/dashboard3.png" alt="Advanced Dashboard Screenshot 3" class="gallery-img">
-                        <p class="gallery-caption">Qualus Audit Dashboard</p>
-                    </div>
-                    <div class="gallery-item">
-                        <img src="images/dashboard4.png" alt="Advanced Dashboard Screenshot 4" class="gallery-img">
-                        <p class="gallery-caption">Foodisoft Dashboard</p>
-                    </div>
-                    <div class="gallery-item">
-                        <img src="images/dashboard5.png" alt="Advanced Dashboard Screenshot 5" class="gallery-img">
-                        <p class="gallery-caption">Dashboard 5</p>
-                    </div>
-                    <div class="gallery-item">
-                        <img src="images/dashboard6.png" alt="Advanced Dashboard Screenshot 6" class="gallery-img">
-                        <p class="gallery-caption">Dashboard 6</p>
-                    </div>
+    <!-- Events Section -->
+    <section id="events" class="section">
+        <h2 class="section-title">Upcoming Events & Festivals</h2>
+        <div class="events-grid">
+            <div class="event-card">
+                <div class="event-date">
+                    <span class="day">Every</span>
+                    <span class="month">Tuesday</span>
+                </div>
+                <div class="event-info">
+                    <h3>Hanuman Puja & Bhajan</h3>
+                    <p>Weekly special puja with Hanuman Chalisa recitation and bhajan kirtan. All devotees are welcome.</p>
                 </div>
             </div>
-                <ul class="achievement-list">
-                    <li>✅ Delivered multiple enterprise SaaS modules to production.</li>
-                    <li>✅ Built scalable REST APIs consumed by web and mobile apps.</li>
-                    <li>✅ Implemented multi-tenant architecture and RBAC.</li>
-                    <li>✅ Optimized database queries and improved application performance.</li>
-                    <li>✅ Supported production deployments and critical hotfix releases.</li>
-                    <li>🏆 Received Best Frontend Developer Award and certificate.</li>
-                    <li>🏆 Received Employee of the Month certificate.</li>
-                    <li>📄 Submitted white paper on capturing and transcribing online multilanguage calls with 100% accuracy into English with discussed pointers, takeaway pointers and decision pointers.</li>
-                </ul>
+            <div class="event-card">
+                <div class="event-date">
+                    <span class="day">Every</span>
+                    <span class="month">Saturday</span>
+                </div>
+                <div class="event-info">
+                    <h3>Sundarkand Path</h3>
+                    <p>Weekly Sundarkand recitation followed by aarti and prasad distribution for all devotees.</p>
+                </div>
             </div>
-        </div>
-
-        <div class="project">
-        <h3>ToDo Application(Interview C# .NET Web API (.NET 8) and react full-stack project)</h3>
-
-        <div class="project-images">
-            <img src="images/to do application.png" alt="ToDo Application Screenshot" class="project-img">
-        </div>
-        <p>
-            This full-stack ToDo application enables efficient task management with CRUD operations and a comprehensive
-            search functionality.
-            Users can create, read, update, and delete tasks, and also filter tasks based on priority levels (high,
-            medium, low) and categories
-            like "work" and "personal" for better organization.
-        </p>
-
-        <h4>Key Features:</h4>
-        <ul>
-            <li><strong>CRUD Operations:</strong> Implemented Create, Read, Update, and Delete functionality for task
-                management.</li>
-            <li><strong>Task Categorization:</strong> Organized tasks by priority (e.g., high, medium, low) and
-                categories (e.g., work, personal)
-                for better task classification and easy filtering.</li>
-            <li><strong>Search Functionality:</strong> Enabled real-time search, allowing users to locate tasks quickly
-                by keywords and filter criteria.</li>
-            <li><strong>Error Handling:</strong> Integrated robust exception handling for user-friendly error messages
-                and seamless user experience.</li>
-        </ul>
-
-        <h4>Technology Stack:</h4>
-        <p><strong>Frontend:</strong> React.js</p>
-        <p><strong>Backend:</strong> C# .NET Web API (.NET 8)</p>
-
-        <h4>Highlights:</h4>
-        <ul>
-            <li>Delivered a responsive, interactive frontend with React.js.</li>
-            <li>Built backend APIs in C# .NET to manage tasks efficiently and securely.</li>
-            <li>Ensured robust exception handling, giving clear and helpful messages to users on errors.</li>
-            <li>Enhanced user experience with smooth UI transitions and intuitive navigation.</li>
-        </ul>
-
-        <h4>Code Repository:</h4>
-        <p><a href="https://github.com/Vinodyvini/Assianmnet-.Net-React-todo-app.git" target="_blank">View on GitHub</a></p>
-        <p>LiveDemo: <a
-                href="https://github.com/Vinodyvini/Assianmnet-.Net-React-todo-app/blob/b06d6d129d7d670073958561f585400766db1fc8/README.md"
-                target="_blank">LiveDemo of App</a></p>
-        </div>
-        <div class="project">
-            <h3>Employee Management System with Role-Based Access(Full-stack project for greatlearning Spring Boot (Java) with MySQL Database and react)</h3>
-                    <div class="project-images">
-            <img src="images/employe_management.png" alt="ToDo Application Screenshot" class="project-img">
-        </div>
-            <p>
-                This full-stack Employee Management System provides a secure platform for managing employee records. It
-                includes role-based access control where an admin can add and delete employees, while regular users can
-                only view the employee list. The application uses JWT token-based authentication for secure access and
-                stores tokens in local storage to maintain user sessions.
-            </p>
-        
-            <h4>Key Features:</h4>
-            <ul>
-                <li><strong>Role-Based Access Control:</strong> Admin users can add and delete employee records, while
-                    non-admin users have view-only access to the employee list.</li>
-                <li><strong>JWT Authentication:</strong> Integrated JWT tokens for secure authentication and session
-                    management.</li>
-                <li><strong>Employee Management:</strong> Allows viewing, adding, and deleting employees based on user roles.</li>
-                <li><strong>Persistent Login:</strong> Utilizes local storage for JWT tokens to maintain user sessions
-                    across page refreshes.</li>
-            </ul>
-        
-            <h4>Technology Stack:</h4>
-            <p><strong>Frontend:</strong> React.js</p>
-            <p><strong>Backend:</strong> Spring Boot (Java) with MySQL Database</p>
-        
-            <h4>Highlights:</h4>
-            <ul>
-                <li>Developed a dynamic frontend in React.js with an intuitive user interface.</li>
-                <li>Implemented a Spring Boot backend with secure REST APIs, using JWT for authentication and role-based
-                    authorization.</li>
-                <li>Provided seamless access control with detailed error messages for unauthorized actions.</li>
-                <li>Optimized database operations and ensured data security with MySQL.</li>
-            </ul>
-        
-            <h4>Code Repository:</h4>
-            <p><a href="https://github.com/Vinodyvini/Spring_boot_react_app_jwt_security.git" target="_blank">View on GitHub</a></p>
-            <p>LiveDemo: <a
-                href="https://github.com/Vinodyvini/Spring_boot_react_app_jwt_security/blob/a95b5370e140dc25e4e40e542b68ea93ac00b042/README.md"
-                target="_blank">LiveDemo of App</a></p>
-        </div>        
-        <div class="project">
-            <h3>Node Pipeline Builder(Interviwe assignment python(fast Api) and react full stack project)</h3>
-                                <div class="project-images">
-            <img src="images/node_builder.png" alt="ToDo Application Screenshot" class="project-img">
-        </div>
-            <p>
-                This full-stack application enables users to build and validate custom pipelines with a visual node-based interface.
-                Featuring dynamic node abstraction and seamless frontend-backend integration, the tool provides efficient
-                pipeline management, allowing users to create, connect, and validate node networks with ease.
-            </p>
-        
-            <h4>Key Features:</h4>
-            <ul>
-                <li><strong>Node Abstraction:</strong> Implemented reusable node components to streamline the creation of new nodes
-                    with minimal code repetition.</li>
-                <li><strong>Responsive Node Layout:</strong> Enhanced user experience with dynamically resizing nodes
-                    and real-time variable recognition using JavaScript expressions.</li>
-                <li><strong>Backend Integration:</strong> Integrated frontend with FastAPI backend to validate node
-                    pipelines, ensuring Directed Acyclic Graph (DAG) compliance.</li>
-                <li><strong>Result Display:</strong> Displayed validation results with a user-friendly alert, summarizing the
-                    number of nodes, edges, and DAG status.</li>
-            </ul>
-        
-            <h4>Technology Stack:</h4>
-            <p><strong>Frontend:</strong> React.js</p>
-            <p><strong>Backend:</strong> Python (FastAPI)</p>
-        
-            <h4>Highlights:</h4>
-            <ul>
-                <li>Designed an efficient node abstraction model, reducing code duplication and enhancing maintainability.</li>
-                <li>Created a responsive interface that adjusts node dimensions based on input and dynamically adds handles for
-                    user-defined variables.</li>
-                <li>Built backend logic for pipeline validation, including node/edge counting and DAG verification.</li>
-                <li>Provided clear, immediate feedback to users with alert-based result display.</li>
-            </ul>
-        
-            <h4>Code Repository:</h4>
-            <p><a href="https://github.com/Vinodyvini/Vinod_Yadav_technical_assessment.git" target="_blank">View on GitHub</a></p>
-            <p>LiveDemo: <a href="https://drive.google.com/file/d/15UK-a7Xqa-1gkw4B6OUUkRyZ2KUOY_Hv/view?usp=sharing" target="_blank">Live Demo of App</a></p>
-        </div>        
-        <div class="project">
-            <h3>LinkedIn AI Reply Chrome Extension(Interview Assignment in WXT Framework and React, TypeScript, Tailwind CSS )</h3>
-                                            <div class="project-images">
-            <img src="images/linkdin_ai_reply_generator.png" alt="ToDo Application Screenshot" class="project-img">
-        </div>
-            <p>
-                This Chrome extension enhances LinkedIn messaging by providing AI-generated replies, allowing users to respond more effectively and efficiently.
-                Built with React, TypeScript, and Tailwind CSS, the extension offers dynamic UI interactions for a smooth user experience. 
-            </p>
-     
-            <h4>Key Features:</h4>
-            <ul>
-                <li><strong>AI-Powered Reply Suggestions:</strong> Assists users by suggesting replies to LinkedIn messages, with options to generate or customize responses.</li>
-                <li><strong>Dynamic UI Interactions:</strong> Utilizes modal popups and text insertion for a seamless user experience.</li>
-                <li><strong>AI Icon Display:</strong> Shows an AI icon that appears on focus and hides on blur, providing an unobtrusive user interface.</li>
-                <li><strong>Text Insertion:</strong> Allows users to directly insert suggested replies into LinkedIn message boxes with a single click.</li>
-            </ul>
-     
-            <h4>Technology Stack:</h4>
-            <p><strong>Frontend:</strong> React, TypeScript, Tailwind CSS</p>
-            <p><strong>Framework:</strong> WXT Framework</p>
-     
-            <h4>Highlights:</h4>
-            <ul>
-                <li>Streamlined the LinkedIn messaging experience with AI-driven reply suggestions.</li>
-                <li>Enhanced user interactivity through focus-sensitive icon display and modal popups.</li>
-                <li>Enabled effortless text insertion for faster communication.</li>
-                <li>Responsive UI design tailored for Chrome browser extension requirements.</li>
-            </ul>
-     
-            <h4>Code Repository:</h4>
-            <p><a href="https://github.com/Vinodyvini/Take-home-Coding-Assignment.git" target="_blank">View on GitHub</a></p>
-            <p>LiveDemo: <a
-                href="https://github.com/Vinodyvini/Take-home-Coding-Assignment/blob/0b05c27688f19355dabecd845a3b3a3247152408/README.md"
-                target="_blank">LiveDemo of App</a></p>
-        </div>
-        <div class="project">
-            <h3>Employee Management REST API(full-stack project for greatlearning)</h3>
-                                                        <div class="project-images">
-            <img src="images/employ_management_greatlearning.png" alt="ToDo Application Screenshot" class="project-img">
-        </div>
-            <p>
-                A secure and robust REST API for managing employee records, developed with Spring Boot, Spring Security, and MySQL. 
-                This API provides CRUD operations and role-based access control to ensure data security and effective user management.
-            </p>
-     
-            <h4>Key Features:</h4>
-            <ul>
-                <li><strong>CRUD Operations:</strong> Supports Create, Read, Update, and Delete operations for managing employee records.</li>
-                <li><strong>Role-Based Access Control:</strong> Utilizes Spring Security to restrict access based on user roles, ensuring data protection.</li>
-                <li><strong>Data Sorting:</strong> Provides sorting capabilities for employee records based on various criteria for better data organization.</li>
-                <li><strong>Backend Integration:</strong> Integrated with Spring Data JPA and MySQL to ensure efficient data storage and retrieval.</li>
-            </ul>
-     
-            <h4>Technology Stack:</h4>
-            <p><strong>Backend:</strong> Java, Spring Boot, Spring Security, JPA, MySQL</p>
-            <p><strong>APIs:</strong> RESTful APIs for efficient communication between client and server</p>
-     
-            <h4>Highlights:</h4>
-            <ul>
-                <li>Ensured secure access to employee records using role-based access control with Spring Security.</li>
-                <li>Delivered a user-friendly experience with sorted and searchable employee data.</li>
-                <li>Optimized backend performance through effective data management with Spring Data JPA.</li>
-                <li>Achieved modular, reusable code for enhanced project maintainability.</li>
-            </ul>
-     
-            <h4>Code Repository:</h4>
-            <p><a href="https://github.com/Vinodyvini/Vinod_BED_GradedAssi4_EMS_RETPlusUIApp.git" target="_blank">View on GitHub</a></p>
-            <p>LiveDemo: <a
-                href="https://docs.google.com/document/d/1kepgBo2DjD6BPOIqEraUcd95i1RkkQG5/edit?usp=sharing&ouid=117312790826904292892&rtpof=true&sd=true"
-                target="_blank">LiveDemo of App</a></p>
-        </div>
-        <div class="project">
-            <h3>Movies on the Tip(full stack project)</h3>
-                                                                    <div class="project-images">
-            <img src="images/movies_on_tip.png" alt="ToDo Application Screenshot" class="project-img">
-        </div>
-            <p>
-                A responsive movie management application developed with React, designed to provide users with an engaging platform to search for movies, manage favorites, and enjoy dynamic UI updates.
-            </p>
-     
-            <h4>Key Features:</h4>
-            <ul>
-                <li><strong>Responsive Design:</strong> Utilizes CSS and React to create a mobile-friendly interface for an optimal user experience across devices.</li>
-                <li><strong>Search Functionality:</strong> Enables users to search for movies in real-time, enhancing discoverability and engagement.</li>
-                <li><strong>Favorites Management:</strong> Allows users to save their favorite movies, with the functionality to add or remove entries easily.</li>
-                <li><strong>Dynamic UI Updates:</strong> Implements React hooks to ensure smooth and interactive updates to the user interface without page reloads.</li>
-            </ul>
-     
-            <h4>Technology Stack:</h4>
-            <p><strong>Frontend:</strong> React, HTML, CSS, JavaScript</p>
-            <p><strong>Data Handling:</strong> JSON, REST API for fetching movie data</p>
-     
-            <h4>Highlights:</h4>
-            <ul>
-                <li>Optimized user experience through local storage, ensuring persistent favorites even after refreshing the page.</li>
-                <li>Integrated a REST API for seamless access to real-time movie data.</li>
-                <li>Leveraged React hooks to simplify state management and enhance performance.</li>
-                <li>Designed a user-friendly interface with a focus on usability and accessibility.</li>
-            </ul>
-     
-            <h4>Code Repository:</h4>
-            <p><a href="https://github.com/Vinodyvini/Vinod_FSD_RactJs_GradedAssignment3.git" target="_blank">View on GitHub</a></p>
-            <p>LiveDemo: <a
-                href="https://drive.google.com/file/d/1ajQY92dI5kqZM9fPqUW5nPl6wHq3drAG/view"
-                target="_blank">LiveDemo of App</a></p>
-        </div>    
-        <div class="project">
-            <h3>Expense Sharing Application(full stack project)</h3>
-                                                                                <div class="project-images">
-            <img src="images/expense_sharing_app.png" alt="ToDo Application Screenshot" class="project-img">
-        </div>
-            <p>
-                A user-friendly expense-sharing platform developed with React, designed to facilitate easy management and tracking of shared expenses among users.
-            </p>
-     
-            <h4>Key Features:</h4>
-            <ul>
-                <li><strong>Dynamic ID Generation:</strong> Automatically generates unique IDs for each expense entry, ensuring accurate tracking and management.</li>
-                <li><strong>React Router Integration:</strong> Implements seamless navigation between different application views for enhanced user experience.</li>
-                <li><strong>Client-Side Form Validation:</strong> Ensures data integrity and user input validation before submission, improving overall application robustness.</li>
-            </ul>
-     
-            <h4>Technology Stack:</h4>
-            <p><strong>Frontend:</strong> React, HTML, CSS, JavaScript</p>
-            <p><strong>Mock Backend:</strong> JSON Server for RESTful data management</p>
-     
-            <h4>Highlights:</h4>
-            <ul>
-                <li>Utilized JSON Server to simulate backend functionality, allowing for efficient testing and development of RESTful APIs.</li>
-                <li>Designed intuitive forms with real-time validation feedback to enhance user interactions and minimize errors.</li>
-                <li>Leveraged React Router for a fluid user experience, providing easy navigation between different sections of the application.</li>
-                <li>Emphasized modular code structure for improved maintainability and scalability of the application.</li>
-            </ul>
-     
-            <h4>Code Repository:</h4>
-            <p><a href="https://github.com/Vinodyvini/Vinod_React_JS_Lab_4.git" target="_blank">View on GitHub</a></p>
-            <p>LiveDemo: <a
-                href="https://drive.google.com/file/d/184GkvEsuXZsxwCCyo4MwcqFqm8Srz_AD/view?usp=drive_link"
-                target="_blank">LiveDemo of App</a></p>
-        </div> 
-        <div class="project">
-            <h3>Resume Management Application</h3>
-            <p>
-                A secure job application viewer built with HTML, CSS, and JavaScript, designed for recruiters to efficiently manage and filter job applications.
-            </p>
-     
-            <h4>Key Features:</h4>
-            <ul>
-                <li><strong>Login Authentication:</strong> Integrated secure login functionality to restrict access to authorized users only.</li>
-                <li><strong>Dynamic Navigation:</strong> Implemented smooth navigation for an intuitive and organized user experience.</li>
-                <li><strong>Job Filtering:</strong> Enabled job filtering based on various criteria, stored in JSON, for quick and relevant application views.</li>
-            </ul>
-     
-            <h4>Technology Stack:</h4>
-            <p><strong>Frontend:</strong> HTML, CSS, JavaScript</p>
-            <p><strong>Data Management:</strong> JSON for structured data storage and Local Storage for data persistence</p>
-     
-            <h4>Highlights:</h4>
-            <ul>
-                <li>Utilized local storage for persistent data management, eliminating the need for server dependencies and ensuring data is saved between sessions.</li>
-                <li>Implemented criteria-based filtering to allow users to quickly find relevant job applications.</li>
-                <li>Designed a clean and responsive interface for an enhanced user experience.</li>
-                <li>Emphasized security and ease of use with a simple but effective login authentication system.</li>
-            </ul>
-     
-            <h4>Code Repository:</h4>
-            <p><a href="https://github.com/Vinodyvini/Vinod_Frontend--Graded-Assignment--2---JavaScript_Resume_App.git" target="_blank">View on GitHub</a></p>
-        </div>  
-        <div class="project">
-            <h3>Quiz Application Project</h3>
-            <p>
-                An interactive quiz system designed using HTML, CSS, and vanilla JavaScript to provide users with a fun and engaging way to test their knowledge.
-            </p>
-     
-            <h4>Key Features:</h4>
-            <ul>
-                <li><strong>Dynamic Question Rendering:</strong> Questions are loaded dynamically, providing a smooth and interactive experience.</li>
-                <li><strong>Real-Time Score Tracking:</strong> User's scores are updated in real-time, allowing them to see their progress immediately after each question.</li>
-            </ul>
-     
-            <h4>Technology Stack:</h4>
-            <p><strong>Frontend:</strong> HTML, CSS, JavaScript</p>
-     
-            <h4>Highlights:</h4>
-            <ul>
-                <li>Created a responsive and visually appealing interface for easy interaction.</li>
-                <li>Implemented JavaScript logic for dynamic question handling and score calculation, enhancing the user experience.</li>
-                <li>Structured code for easy scalability, allowing more questions or categories to be added seamlessly.</li>
-            </ul>
-     
-            <h4>Code Repository:</h4>
-            <p><a href="https://github.com/Vinodyvini/Vinod_FSD_JS_LAB2.git" target="_blank">View on GitHub</a></p>
-        </div>    
-        <div class="project">
-            <h3>Weather Information Application</h3>
-            <p>
-                A real-time weather application built with HTML, CSS, and JavaScript, featuring API integration to deliver accurate, location-based weather updates.
-            </p>
-     
-            <h4>Key Features:</h4>
-            <ul>
-                <li><strong>Real-Time Weather Data:</strong> Utilizes API integration to fetch up-to-date weather information based on user location.</li>
-                <li><strong>Location-Based Updates:</strong> Automatically detects user location for personalized weather updates.</li>
-                <li><strong>Responsive and Intuitive UI:</strong> Designed with a user-friendly, responsive interface that adapts to different screen sizes.</li>
-            </ul>
-     
-            <h4>Technology Stack:</h4>
-            <p><strong>Frontend:</strong> HTML, CSS, JavaScript</p>
-            <p><strong>API Integration:</strong> Weather API for real-time data</p>
-     
-            <h4>Highlights:</h4>
-            <ul>
-                <li>Enhanced user experience with an intuitive, clean, and responsive design.</li>
-                <li>Implemented JavaScript logic for seamless API requests and data handling, enabling real-time weather display.</li>
-                <li>Adaptable for different geographical locations, offering weather updates based on user’s GPS coordinates.</li>
-            </ul>
-     
-            <h4>Code Repository:</h4>
-            <p><a href="https://github.com/Vinodyvini/Vinod_JavaScript_Lab-03.git" target="_blank">View on GitHub</a></p>
-        </div>  
-        <div class="project">
-            <h3>Pharmacy Website Project</h3>
-            <p>
-                A responsive pharmacy website built with HTML, CSS, and JavaScript, featuring product listings, easy navigation, and client-side form validation for prescription orders.
-            </p>
-     
-            <h4>Key Features:</h4>
-            <ul>
-                <li><strong>Product Listings:</strong> Displays a catalog of pharmacy products with descriptions and pricing.</li>
-                <li><strong>User-Friendly Navigation:</strong> Provides a clear and intuitive navigation structure for easy browsing.</li>
-                <li><strong>Form Validation for Prescription Orders:</strong> Implements client-side validation to ensure accurate user input during prescription ordering.</li>
-            </ul>
-     
-            <h4>Technology Stack:</h4>
-            <p><strong>Frontend:</strong> HTML, CSS, JavaScript</p>
-     
-            <h4>Highlights:</h4>
-            <ul>
-                <li>Responsive design ensures compatibility across various devices and screen sizes.</li>
-                <li>JavaScript-powered form validation enhances user experience by catching errors on the client side.</li>
-                <li>Designed with accessibility in mind, making it easier for users to navigate and place orders.</li>
-            </ul>
-     
-            <h4>Code Repository:</h4>
-            <p><a href="https://github.com/Vinodyvini/Vinod-JavaFSD05Nov2023-Assignments-FE-G4B4_HTML-CSS_GradedProject1-.git" target="_blank">View on GitHub</a></p>
-        </div>  
-        <div class="project">
-            <h3>Employee Management System (MVC Project)</h3>
-                                                                                            <div class="project-images">
-            <img src="images/employ_management_greatlearning_new.png" alt="ToDo Application Screenshot" class="project-img">
-        </div>
-            <p>
-                An Employee Management System built using Spring Boot and Thymeleaf with full MVC architecture. This system allows users to manage employee records by viewing, adding, updating, and deleting records.
-            </p>
-     
-            <h4>Key Features:</h4>
-            <ul>
-                <li><strong>View All Records:</strong> Fetch and display a list of all employees from the database.</li>
-                <li><strong>Insert New Records:</strong> Add new employee records through a user-friendly form.</li>
-                <li><strong>Update Existing Records:</strong> Edit details of an existing employee record.</li>
-                <li><strong>Delete Records:</strong> Remove an employee record from the database.</li>
-            </ul>
-     
-            <h4>Technology Stack:</h4>
-            <p><strong>Backend:</strong> Spring Boot, Spring MVC, Spring Data JPA<br><strong>Frontend:</strong> Thymeleaf, HTML, CSS</p>
-     
-            <h4>Operation Descriptions:</h4>
-            <ul>
-                <li><strong>View All Employees:</strong> Using a GET request mapped to `/employees`, this page displays all employee records in a table format.</li>
-                <li><strong>Add New Employee:</strong> A POST request to `/employees/add` that handles form submissions for new employee data.</li>
-                <li><strong>Update Employee:</strong> Mapped to `/employees/edit/{id}`, this allows editing an existing record.</li>
-                <li><strong>Delete Employee:</strong> Accessible via a DELETE request at `/employees/delete/{id}`, allowing users to remove a record.</li>
-            </ul>
-     
-            <h4>Code Repository:</h4>
-            <p><a href="https://github.com/Vinodyvini/Vinod_BED_Lab5_Spring_MVC.git" target="_blank">View on GitHub</a></p>
-            <p>LiveDemo: <a
-                href="https://drive.google.com/file/d/1yLfaWP7ZxJcAIVoP4mjqBv1bYJLbh6gI/view?usp=sharing"
-                target="_blank">LiveDemo of App</a></p>
-        </div> 
-        <div class="project">
-            <h3>Debate Event Registration System</h3>
-                                                                                            <div class="project-images">
-            <img src="images/debate_event_registration.png" alt="ToDo Application Screenshot" class="project-img">
-        </div>
-            <p>
-                A dynamic web application created for managing student registrations for a college debate event. Developed with Spring MVC and Hibernate ORM, this application performs CRUD operations on a database table and includes a security layer with role-based access control.
-            </p>
-     
-            <h4>Key Features:</h4>
-            <ul>
-                <li><strong>Insert Records:</strong> Allows authorized users to add new student registrations to the database.</li>
-                <li><strong>Update Records:</strong> Enables admins to edit existing student details.</li>
-                <li><strong>Delete Records:</strong> Admins can delete a student's record from the table.</li>
-                <li><strong>View All Records:</strong> Lists all registered students with details such as ID, first name, last name, course, and country.</li>
-                <li><strong>Role-Based Access Control:</strong> Includes two roles, USER and ADMIN. 
-                    <ul>
-                        <li><strong>ADMIN:</strong> Can perform all operations (view, save, update, delete).</li>
-                        <li><strong>USER:</strong> Can only view and save details.</li>
-                    </ul>
-                </li>
-            </ul>
-     
-            <h4>Technology Stack:</h4>
-            <p><strong>Backend:</strong> Spring MVC, Hibernate ORM<br><strong>Database:</strong> MySQL<br><strong>Security:</strong> Spring Security</p>
-     
-            <h4>Operation Descriptions:</h4>
-            <ul>
-                <li><strong>Insert Record:</strong> A POST request at `/students/add` that saves new student information.</li>
-                <li><strong>Update Record:</strong> Allows admins to edit a student's details with a POST request to `/students/edit/{id}`.</li>
-                <li><strong>Delete Record:</strong> Accessible only to admins via a DELETE request at `/students/delete/{id}`.</li>
-                <li><strong>View All Records:</strong> Displays all records in a table format using a GET request at `/students`.</li>
-                <li><strong>Security:</strong> Utilizes Spring Security to restrict CRUD access based on user roles.</li>
-            </ul>
-     
-            <h4>Code Repository:</h4>
-            <p><a href="https://github.com/Vinodyvini/Vinod_BED_Lab6_Student_Database_Management_App.git" target="_blank">View on GitHub</a></p>
-            <p>LiveDemo: <a
-                href="https://drive.google.com/file/d/1PQIZl547hQBocsxt8n6TsHWCglv2hsNn/view?usp=sharing"
-                target="_blank">LiveDemo of App</a></p>
-        </div>
-        <div class="project">
-            <h3>E-Commerce Website Management System</h3>
-            <p>
-                A comprehensive web application designed to manage the data of an E-Commerce platform. This application utilizes MySQL for database management and facilitates the admin team with various SQL queries to retrieve summarized data from the database tables.
-            </p>
-        
-            <h4>Key Features:</h4>
-            <ul>
-                <li><strong>Database Design:</strong> Structured tables for suppliers, customers, categories, products, supplier pricing, orders, and ratings.</li>
-                <li><strong>Data Insertion:</strong> Supports inserting initial data into multiple tables to set up the database.</li>
-                <li><strong>Data Retrieval:</strong> Provides SQL queries for summarized reports on customer orders, product pricing, and supplier details.</li>
-                <li><strong>Stored Procedures:</strong> Includes stored procedures for complex queries like supplier ratings and types of services based on ratings.</li>
-                <li><strong>Analytics:</strong> Enables querying customer orders based on gender, product details, and more to aid business decisions.</li>
-            </ul>
-        
-            <h4>Technology Stack:</h4>
-            <p><strong>Backend:</strong> MySQL<br><strong>Database Management:</strong> SQL Queries, Stored Procedures</p>
-        
-            <h4>Operation Descriptions:</h4>
-            <ul>
-                <li><strong>Data Insertion:</strong> Insert initial data into supplier, customer, category, product, supplier pricing, order, and rating tables using INSERT statements.</li>
-                <li><strong>Display Total Customers:</strong> Query to count customers based on gender who placed orders of at least Rs.3000.</li>
-                <li><strong>Order Details:</strong> Retrieve orders along with product names for a specific customer using JOIN queries.</li>
-                <li><strong>Supplier Information:</strong> List suppliers who can supply more than one product.</li>
-                <li><strong>Least Expensive Products:</strong> Fetch the least expensive product from each category along with details.</li>
-                <li><strong>Product Information:</strong> Display product ID and name for products ordered after a certain date.</li>
-                <li><strong>Customer Filtering:</strong> Retrieve customer names and genders based on name patterns.</li>
-                <li><strong>Supplier Ratings:</strong> Create a stored procedure to display supplier ratings and service types based on average ratings.</li>
-            </ul>
-        
-            <h4>Code Repository:</h4>
-            <p><a href="https://github.com/Vinodyvini/Vinod_Databases_and_ORM_Lab4.git" target="_blank">View on GitHub</a></p>
-        </div>
-        <div class="project">
-            <h3>Skyscraper Construction Analysis Program</h3>
-            <p>
-                A program developed to assist in the construction process of a skyscraper in Mumbai. This program analyzes the daily assembly of floors based on their distinct sizes and ensures that the larger floors are placed at the bottom of the building.
-            </p>
-        
-            <h4>Key Features:</h4>
-            <ul>
-                <li><strong>Daily Floor Input:</strong> Takes daily input for floor sizes provided by factories.</li>
-                <li><strong>Assembly Order:</strong> Displays the order of construction based on available floors, ensuring the larger floors are assembled first.</li>
-                <li><strong>Dynamic Output:</strong> Prints the sizes of floors that can be assembled each day, with empty lines for days when no assembly is possible.</li>
-            </ul>
-        
-            <h4>Technology Stack:</h4>
-            <p><strong>Programming Language:</strong> Java</p>
-        
-            <h3>Binary Search Tree Modification Program</h3>
-            <p>
-                A program designed to modify a complete binary search tree (BST) by removing all left nodes and converting it into a right-skewed tree, displaying the node values in ascending order.
-            </p>
-        
-            <h4>Key Features:</h4>
-            <ul>
-                <li><strong>Tree Structure:</strong> Constructs a complete BST with hardcoded values.</li>
-                <li><strong>Left Node Removal:</strong> Converts the tree such that it contains no left nodes, resulting in a right-skewed tree.</li>
-                <li><strong>Ascending Order Display:</strong> Displays the node values in ascending order after modification.</li>
-            </ul>
-        
-            <h4>Technology Stack:</h4>
-            <p><strong>Programming Language:</strong> Java</p>
-        
-            <h4>Code Repository:</h4>
-            <p><a href="https://github.com/Vinodyvini/Vinod_DSA_Group_Assignment2.git" target="_blank">View on GitHub</a></p>
-        </div>
-        <div class="project">
-            <h3>Banking Application System</h3>
-            <p>
-                A console-based application designed for managing customer bank accounts, enabling functionalities like checking balance, depositing, withdrawing, and transferring funds. The application includes features for validating customer credentials and generating OTPs for secure transactions.
-            </p>
-        
-            <h4>Key Features:</h4>
-            <ul>
-                <li><strong>Check Balance:</strong> Customers can view their account balance securely.</li>
-                <li><strong>Deposit Funds:</strong> Allows customers to deposit money into their accounts.</li>
-                <li><strong>Withdraw Funds:</strong> Enables customers to withdraw money, ensuring sufficient balance before processing.</li>
-                <li><strong>Transfer Funds:</strong> Customers can transfer money to another account after validating with an OTP.</li>
-                <li><strong>Secure Login:</strong> Utilizes account number and password validation for secure access.</li>
-            </ul>
-        
-            <h4>Technology Stack:</h4>
-            <p>
-                <strong>Backend:</strong> Java<br>
-                <strong>Framework:</strong> Spring (for a potential future enhancement)<br>
-                <strong>Database:</strong> MySQL (for account details in future versions)
-            </p>
-        
-            <h4>Operation Descriptions:</h4>
-            <ul>
-                <li><strong>Login:</strong> Users enter their account number and password to access their accounts.</li>
-                <li><strong>Check Balance:</strong> A call to the method <code>checkBalance(Customer customer)</code> returns the current balance.</li>
-                <li><strong>Deposit Funds:</strong> Users can deposit an amount via <code>deposit(Customer customer, int amount)</code> method.</li>
-                <li><strong>Withdraw Funds:</strong> Withdrawal is managed through the <code>withdraw(Customer customer, int amount)</code> method, checking for sufficient balance.</li>
-                <li><strong>Transfer Funds:</strong> Transfers are processed using the <code>transfer(Customer sender, Customer receiver, int amount, int otp)</code> method, requiring OTP verification.</li>
-            </ul>
-        
-            <h4>Code Repository:</h4>
-            <p><a href="https://github.com/Vinodyvini/BankProject.git" target="_blank">View on GitHub</a></p>
-        </div>
-        <div class="work-experience">
-            <h2>Work Experience</h2>
-        
-            <div class="experience">
-                <h3>KANISHKA SOFTWARE PRIVATE LIMITED</h3>
-                <p><strong>Position:</strong> Full Stack Developer</p>
-                <p><strong>Duration:</strong> Jan 2025 – Nov 2026</p>
-                <p><strong>Responsibilities:</strong></p>
-                <ul>
-                    <li>Develop enterprise SaaS and client applications using Laravel, Angular and React.</li>
-                    <li>Design and implement secure REST APIs for web and mobile platforms.</li>
-                    <li>Implemented company-based multi-tenant SaaS architecture for data isolation.</li>
-                    <li>Developed authentication and authorization using Laravel Sanctum and RBAC.</li>
-                    <li>Built Company, Branch, Department, Category, User, Role, Permission and Ticket Management modules.</li>
-                    <li>Developed responsive dashboards, reports and analytics.</li>
-                    <li>Worked on Enterprise Helpdesk SaaS, Attendance &amp; HRMS, Qualus Audit &amp; Compliance and Society Management platforms.</li>
-                    <li>Optimized MySQL queries and improved application performance.</li>
-                    <li>Integrated AJAX-based dynamic UI interactions.</li>
-                    <li>Supported production deployments, hotfixes and release management.</li>
-                    <li>Collaborated with QA, DevOps and business teams in Agile sprints.</li>
-                    <li>Working on a live Angular, React, Laravel project integrating Metronic, Tailwind CSS, and PrimeNG to build advanced dashboards.</li>
-                    <li>Implementing API integration with a Laravel backend, handling token management, ApexCharts, and custom pipes.</li>
-                    <li>Collaborating with backend (Laravel) and cloud (AWS) teams, utilizing Jira for CI/CD and Atlassian tools for repository management.</li>
-                    <li>Led the Vidyarthi Vigyan Manthan project and BlueOrbit One App project, and worked on other company projects.</li>
-                </ul>
-                <p><strong>Achievement:</strong> Received the Best Frontend Developer Award. Submitted a white paper on multilanguage transcribing technology.</p>
+            <div class="event-card featured">
+                <div class="event-date">
+                    <span class="day">Annual</span>
+                    <span class="month">Hanuman Jayanti</span>
+                </div>
+                <div class="event-info">
+                    <h3>Hanuman Jayanti Mahotsav</h3>
+                    <p>Grand celebration of Lord Hanuman's birthday with special puja, procession, prasad, and cultural programs.</p>
+                </div>
             </div>
-            <div class="experience">
-                <h3>THE360EXPERIENCE</h3>
-                <p><strong>Position:</strong> Unity Developer</p>
-                <p><strong>Duration:</strong> Jan 2023 - July 2023</p>
-                <p><strong>Role:</strong> Prototyping on Unity, focusing on UI-based applications, AR applications using Vuforia, Oculus Quest 2 Mixed Reality applications with Oculus integration, video player development for Oculus Quest 2, and interactive reality applications using Kinect SDK.</p>
-                <p><strong>Project Link:</strong> <a href="https://drive.google.com/file/d/1TT2Wuox0iarmJRjyxkE1-psGKcQaipeE/view?usp=sharing" target="_blank">View Project Videos</a></p>
+            <div class="event-card">
+                <div class="event-date">
+                    <span class="day">Annual</span>
+                    <span class="month">Ram Navami</span>
+                </div>
+                <div class="event-info">
+                    <h3>Ram Navami Celebration</h3>
+                    <p>Special prayers and celebrations on the occasion of Lord Ram's birthday with bhajan and prasad.</p>
+                </div>
             </div>
-        
-            <div class="experience">
-                <h3>Immersionx Technologies LLP</h3>
-                <p><strong>Position:</strong> CAD-Virtual Reality System Engineer and Developer</p>
-                <p><strong>Duration:</strong> Aug 2022 - Jan 2023</p>
-                <p><strong>Role:</strong> Providing design solutions and validation, modeling concepts in SolidWorks, optimizing models in Pixyz, and projecting content in a cave and power wall using 3DEXCITE Deltagen 2022, along with Python coding in Worldviz Vizard 5 & 7. Completed an internship in Unity.</p>
-            </div>
-        
-            <div class="experience">
-                <h3>Vizexperts India Pvt. Ltd.</h3>
-                <p><strong>Position:</strong> CAD-VR Engineer (VR Lab In Charge Indian Navey)</p>
-                <p><strong>Duration:</strong> Nov 2020 - Aug 2022</p>
-                <p><strong>Role:</strong> Provided design solutions and validation, overseeing clearance of ship compartments (LOI) for production using various virtual reality, augmented reality, and CAD software (Aveva Marine, Techviz, EXXAR).</p>
-            </div>
-        
-            <div class="experience">
-                <h3>CMAT Center (CAD and Multimedia Animation and Training Center)</h3>
-                <p><strong>Position:</strong> Design Engineer & Business Support Executive</p>
-                <p><strong>Duration:</strong> Oct 2019 - Feb 2020</p>
-                <p><strong>Role:</strong> CAD faculty and business expansion through franchise development and student recruitment (SolidWorks, AutoCAD, NX CAD).</p>
-            </div>
-        
-            <div class="experience">
-                <h3>South Western Indian Railway</h3>
-                <p><strong>Position:</strong> CAD Engineer</p>
-                <p><strong>Duration:</strong> Apr 2018 - Feb 2019</p>
-                <p><strong>Role:</strong> Design, drafting, and documentation of cable core plans, cable route plans, track bonding plans, and signal interlocking plans using CAD software (AutoCAD).</p>
-            </div>
-        
-            <div class="experience">
-                <h3>Synergie Precision Pvt Ltd</h3>
-                <p><strong>Position:</strong> CAD-Production Engineer</p>
-                <p><strong>Duration:</strong> Feb 2017 - Mar 2018</p>
-                <p><strong>Role:</strong> Research, design, drafting, modeling, animation, and documentation of assembly drawings for special purpose machines, jigs, and fixtures using CAD software (SolidWorks, AutoCAD, CATIA).</p>
-            </div>   
-        </div>
-
-        <div class="hobbies">
-            <h2>Hobbies &amp; Interests</h2>
-            <ul class="hobbies-list">
-                <li>🎸 Playing Guitar</li>
-                <li>🏋️ Gym</li>
-                <li>🏏 Cricket</li>
-                <li>♟️ Chess</li>
-                <li>✈️ Traveling</li>
-                <li>📚 Reading Books</li>
-            </ul>
-        </div>
-
-        <!-- Add more projects as needed -->
-    </section>
-
-    </section>
-
-    <section id="education">
-        <h2>Education &amp; Certification</h2>
-        <div class="education-item">
-            <h3>Advanced Certification in Full Stack Software Development</h3>
-            <p><strong>Institution:</strong> IIT Roorkee (Great Learning)</p>
-        </div>
-        <div class="education-item">
-            <h3>B.E. Mechanical Engineering</h3>
         </div>
     </section>
 
-    <section id="achievements">
-        <h2>Achievements</h2>
-        <ul class="achievement-list">
-            <li>📄 Submitted a white paper on transcribing online multilanguage calls with 100% accuracy into English, with discussed pointers, takeaway pointers and decision pointers.</li>
-            <li>🏆 Received Best Frontend Developer Award and certificate at Kanishka Software Pvt. Ltd.</li>
-            <li>🏆 Received Employee of the Month certificate.</li>
-        </ul>
+    <!-- Gallery Section -->
+    <section id="gallery" class="section section-alt">
+        <h2 class="section-title">Temple Gallery</h2>
+        <p class="section-subtitle">Photos coming soon — Add your temple images to the <strong>images/</strong> folder</p>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="images/main entrance.jpeg" alt="Temple Main Entrance" class="gallery-img">
+                <p>Temple Main Entrance</p>
+            </div>
+            <div class="gallery-item">
+                <img src="images/Hanuman statu.jpeg" alt="Hanuman Statue" class="gallery-img">
+                <p>Hanuman Statue</p>
+            </div>
+            <div class="gallery-item">
+                <img src="images/garbh gerey.jpeg" alt="Garbh Giri Pratima" class="gallery-img">
+                <p class="gallery-card-title">गर्भ गिरी प्रतिमा हनुमान जी</p>
+                <p class="gallery-card-desc">यह प्रतिमा 70 साल पुरानी है। यह प्रतिमा पहले यही पीपल के वृक्ष पर सन्यासी बाबा तपस्या किए हैं।</p>
+            </div>
+            <div class="gallery-item">
+                <img src="images/people tree.jpeg" alt="Sanyasi Baba Tapasthali" class="gallery-img">
+                <p class="gallery-card-title">यह है सन्यासी बाबा तपोस्थली पीपल का पेड़ चौतरा</p>
+            </div>
+            <div class="gallery-item">
+                <img src="images/veer baba.jpeg" alt="Veer Baba" class="gallery-img">
+                <p class="gallery-card-title">बाल ब्रह्मचारी सन्यासी वीर बाबा</p>
+            </div>
+            <div class="gallery-item">
+                <img src="images/Main Deity.jpeg" alt="Main Deity" class="gallery-img">
+                <p>Main Deity</p>
+                <p class="pujari-name">पुजारी विकास मिश्रा</p>
+            </div>
+            <div class="gallery-item">
+                <img src="images/main daity 2.jpeg" alt="Main Deity" class="gallery-img">
+                <p>Main Deity</p>
+                <p class="pujari-name">पुजारी विकास मिश्रा</p>
+            </div>
+            <div class="gallery-item">
+                <img src="images/Hanuman bhakt.jpeg" alt="Hanuman Bhakt" class="gallery-img">
+                <p class="gallery-card-title">हनुमान भक्त</p>
+            </div>
+            <div class="gallery-placeholder">
+                <span>🪔</span>
+                <p>Aarti Ceremony</p>
+            </div>
+            <div class="gallery-placeholder">
+                <span>🌸</span>
+                <p>Temple Decoration</p>
+            </div>
+            <div class="gallery-placeholder">
+                <span>🎺</span>
+                <p>Bhajan Program</p>
+            </div>
+            <div class="gallery-placeholder">
+                <span>🎉</span>
+                <p>Festival Celebration</p>
+            </div>
+        </div>
     </section>
 
-    <section id="contact">
-        <h2>Contact</h2>
-        <p>Email: yvini93@gmail.com</p>
-        <p>LinkedIn: <a href="www.linkedin.com/in/vinod-yadav-9837a1146" target="_blank">Vinod Yadav</a></p>
-        <p>GitHub: <a href="https://github.com/Vinodyvini?tab=repositories" target="_blank">Vinod’s GitHub</a></p>
+    <!-- Donations Section -->
+    <section id="donations" class="section">
+        <h2 class="section-title">Support the Temple</h2>
+        <div class="donation-content">
+            <p>Your generous donations help us maintain the temple, conduct religious programs, and serve the community.</p>
+            <div class="donation-options">
+                <div class="donation-card">
+                    <span>🪔</span>
+                    <h3>Daily Puja</h3>
+                    <p>Sponsor daily puja and aarti for the temple</p>
+                </div>
+                <div class="donation-card">
+                    <span>🍛</span>
+                    <h3>Prasad Seva</h3>
+                    <p>Contribute to prasad distribution for devotees</p>
+                </div>
+                <div class="donation-card">
+                    <span>🛕</span>
+                    <h3>Temple Maintenance</h3>
+                    <p>Help maintain and beautify the temple premises</p>
+                </div>
+            </div>
+            <p class="donation-note">To donate, please contact the temple trust directly at the address below.</p>
+        </div>
     </section>
 
-    <footer>
-        <p>© 2024 Vinod Yadav</p>
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+        <h2 class="section-title">Contact & Location</h2>
+        <div class="contact-grid">
+            <div class="contact-card">
+                <span class="contact-icon">📍</span>
+                <h3>Address</h3>
+                <p>Nagar Gaon Hanuman Temple<br>Nagar Gaon, [Nagar Gaon/Dakwa]<br>[Jaunpur], [Uttar Pradesh] – [PIN Code]</p>
+            </div>
+            <div class="contact-card">
+                <span class="contact-icon">📞</span>
+                <h3>Phone</h3>
+                <p>Temple Trust: [7080079762]<br>Pujari: [7080079762]</p>
+            </div>
+            <div class="contact-card">
+                <span class="contact-icon">🕐</span>
+                <h3>Darshan Hours</h3>
+                <p>Morning: 5:00 AM – 12:00 PM<br>Evening: 4:00 PM – 9:00 PM<br>Open all 7 days</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>🙏 जय श्री हनुमान 🙏</p>
+        <p>© 2025 Nagar Gaon Hanuman Temple. All rights reserved.</p>
     </footer>
+
     <script src="script.js"></script>
 </body>
 
