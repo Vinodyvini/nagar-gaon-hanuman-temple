@@ -276,6 +276,185 @@ body {
     color: #666;
 }
 
+/* ===== ADMIN PANEL ===== */
+.gallery-admin-bar {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.btn-admin {
+    background: #b5451b;
+    color: #fff;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background 0.3s;
+}
+
+.btn-admin:hover {
+    background: #e65100;
+}
+
+.modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    z-index: 2000;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-overlay.active {
+    display: flex;
+}
+
+.modal-box {
+    background: #fff;
+    border-radius: 16px;
+    padding: 35px 30px;
+    width: 90%;
+    max-width: 420px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+}
+
+.modal-box h3 {
+    color: #b5451b;
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+.modal-box p {
+    color: #666;
+    margin-bottom: 15px;
+    font-size: 0.95rem;
+}
+
+.modal-box label {
+    display: block;
+    text-align: left;
+    color: #b5451b;
+    font-weight: bold;
+    margin-bottom: 5px;
+    margin-top: 12px;
+    font-size: 0.95rem;
+}
+
+.modal-box input[type="tel"],
+.modal-box input[type="text"] {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #ffe0b2;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-family: inherit;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.modal-box input:focus {
+    border-color: #b5451b;
+}
+
+.modal-box input[type="file"] {
+    width: 100%;
+    padding: 10px 0;
+    font-size: 0.95rem;
+    font-family: inherit;
+}
+
+.modal-error {
+    color: #e53935 !important;
+    font-size: 0.85rem !important;
+    min-height: 20px;
+    margin-top: 5px !important;
+}
+
+.upload-note {
+    color: #ff8f00 !important;
+    font-size: 0.85rem !important;
+    min-height: 20px;
+    margin-top: 5px !important;
+}
+
+.modal-btns {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.btn-confirm {
+    background: #b5451b;
+    color: #fff;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background 0.3s;
+}
+
+.btn-confirm:hover {
+    background: #e65100;
+}
+
+.btn-cancel {
+    background: #eee;
+    color: #555;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.btn-cancel:hover {
+    background: #ddd;
+}
+
+/* Delete button on cards */
+.gallery-item {
+    position: relative;
+}
+
+.delete-btn {
+    display: none;
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: rgba(229,57,53,0.9);
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    z-index: 10;
+    line-height: 32px;
+    text-align: center;
+    padding: 0;
+}
+
+.admin-mode .delete-btn {
+    display: block;
+}
+
+/* Video in gallery */
+.gallery-video {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 0;
+}
+
 /* ===== GALLERY ===== */
 .gallery-grid {
     display: grid;

@@ -143,71 +143,101 @@
     <!-- गैलरी सेक्शन -->
     <section id="gallery" class="section section-alt">
         <h2 class="section-title">मंदिर गैलरी</h2>
-        <p class="section-subtitle">फ़ोटो जल्द आएंगी — अपनी मंदिर की तस्वीरें <strong>images/</strong> फ़ोल्डर में जोड़ें</p>
+        <div class="gallery-admin-bar">
+            <button class="btn-admin" onclick="openAdminModal()">📸 फ़ोटो / वीडियो जोड़ें</button>
+        </div>
+
+        <!-- Admin Login Modal -->
+        <div class="modal-overlay" id="adminModal">
+            <div class="modal-box">
+                <h3>🔐 व्यवस्थापक लॉगिन</h3>
+                <p>अपना मोबाइल नंबर दर्ज करें</p>
+                <input type="tel" id="adminPhone" placeholder="मोबाइल नंबर" maxlength="10">
+                <p class="modal-error" id="loginError"></p>
+                <div class="modal-btns">
+                    <button class="btn-confirm" onclick="verifyAdmin()">प्रवेश करें</button>
+                    <button class="btn-cancel" onclick="closeAdminModal()">रद्द करें</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Upload Modal -->
+        <div class="modal-overlay" id="uploadModal">
+            <div class="modal-box">
+                <h3>📸 फ़ोटो / वीडियो अपलोड करें</h3>
+                <label>शीर्षक (हिंदी में लिखें)</label>
+                <input type="text" id="uploadTitle" placeholder="जैसे: मंगलवार आरती" lang="hi">
+                <label>फ़ोटो या वीडियो चुनें</label>
+                <input type="file" id="uploadFile" accept="image/*,video/*">
+                <p class="upload-note" id="uploadNote"></p>
+                <div class="modal-btns">
+                    <button class="btn-confirm" onclick="uploadMedia()">✅ अपलोड करें</button>
+                    <button class="btn-cancel" onclick="closeUploadModal()">रद्द करें</button>
+                </div>
+            </div>
+        </div>
         <div class="gallery-grid">
-            <div class="gallery-item">
+            <div class="gallery-item" data-id="1">
+                <button class="delete-btn admin-only" onclick="deleteCard(this)" title="हटाएं">🗑️</button>
                 <img src="images/main entrance.jpeg" alt="मंदिर का मुख्य प्रवेश द्वार" class="gallery-img">
                 <p>मंदिर का मुख्य प्रवेश द्वार</p>
             </div>
-            <div class="gallery-item">
+            <div class="gallery-item" data-id="2">
+                <button class="delete-btn admin-only" onclick="deleteCard(this)" title="हटाएं">🗑️</button>
                 <img src="images/Hanuman statu.jpeg" alt="हनुमान प्रतिमा" class="gallery-img">
                 <p>हनुमान प्रतिमा</p>
             </div>
-            <div class="gallery-item">
+            <div class="gallery-item" data-id="3">
+                <button class="delete-btn admin-only" onclick="deleteCard(this)" title="हटाएं">🗑️</button>
                 <img src="images/garbh gerey.jpeg" alt="गर्भ गिरी प्रतिमा" class="gallery-img">
                 <p class="gallery-card-title">गर्भ गिरी प्रतिमा हनुमान जी</p>
                 <p class="gallery-card-desc">यह प्रतिमा 70 साल पुरानी है। यह प्रतिमा पहले यही पीपल के वृक्ष पर सन्यासी बाबा तपस्या किए हैं।</p>
             </div>
-            <div class="gallery-item">
+            <div class="gallery-item" data-id="4">
+                <button class="delete-btn admin-only" onclick="deleteCard(this)" title="हटाएं">🗑️</button>
                 <img src="images/garbh grey mangal var arti 1.jpeg" alt="मंगलवार आरती" class="gallery-img">
                 <p class="gallery-card-title">मंगलवार आरती</p>
             </div>
-            <div class="gallery-item">
+            <div class="gallery-item" data-id="5">
+                <button class="delete-btn admin-only" onclick="deleteCard(this)" title="हटाएं">🗑️</button>
                 <img src="images/garbh grey mangal var arti 2.jpeg" alt="मंगलवार आरती" class="gallery-img">
                 <p class="gallery-card-title">मंगलवार आरती</p>
             </div>
-            <div class="gallery-item">
+            <div class="gallery-item" data-id="6">
+                <button class="delete-btn admin-only" onclick="deleteCard(this)" title="हटाएं">🗑️</button>
                 <img src="images/garbh grey mangal var arti 3.jpeg" alt="मंगलवार आरती" class="gallery-img">
                 <p class="gallery-card-title">मंगलवार आरती</p>
             </div>
-            <div class="gallery-item">
+            <div class="gallery-item" data-id="7">
+                <button class="delete-btn admin-only" onclick="deleteCard(this)" title="हटाएं">🗑️</button>
                 <img src="images/people tree.jpeg" alt="सन्यासी बाबा तपोस्थली" class="gallery-img">
                 <p class="gallery-card-title">यह है सन्यासी बाबा तपोस्थली पीपल का पेड़ चौतरा</p>
             </div>
-            <div class="gallery-item">
+            <div class="gallery-item" data-id="8">
+                <button class="delete-btn admin-only" onclick="deleteCard(this)" title="हटाएं">🗑️</button>
                 <img src="images/veer baba.jpeg" alt="वीर बाबा" class="gallery-img">
                 <p class="gallery-card-title">बाल ब्रह्मचारी सन्यासी वीर बाबा</p>
             </div>
-            <div class="gallery-item">
+            <div class="gallery-item" data-id="9">
+                <button class="delete-btn admin-only" onclick="deleteCard(this)" title="हटाएं">🗑️</button>
                 <img src="images/Main Deity.jpeg" alt="मुख्य देवता" class="gallery-img">
                 <p>मुख्य देवता</p>
                 <p class="pujari-name">पुजारी विकास मिश्रा</p>
             </div>
-            <div class="gallery-item">
+            <div class="gallery-item" data-id="10">
+                <button class="delete-btn admin-only" onclick="deleteCard(this)" title="हटाएं">🗑️</button>
                 <img src="images/main daity 2.jpeg" alt="मुख्य देवता" class="gallery-img">
                 <p>मुख्य देवता</p>
                 <p class="pujari-name">पुजारी विकास मिश्रा</p>
             </div>
-            <div class="gallery-item">
+            <div class="gallery-item" data-id="11">
+                <button class="delete-btn admin-only" onclick="deleteCard(this)" title="हटाएं">🗑️</button>
                 <img src="images/Hanuman bhakt.jpeg" alt="हनुमान भक्त" class="gallery-img">
                 <p class="gallery-card-title">हनुमान भक्त</p>
             </div>
-            <div class="gallery-placeholder">
-                <span>🪔</span>
-                <p>आरती समारोह</p>
-            </div>
-            <div class="gallery-placeholder">
-                <span>🌸</span>
-                <p>मंदिर सजावट</p>
-            </div>
-            <div class="gallery-placeholder">
-                <span>🎺</span>
-                <p>भजन कार्यक्रम</p>
-            </div>
-            <div class="gallery-placeholder">
-                <span>🎉</span>
-                <p>त्योहार उत्सव</p>
-            </div>
+            <!-- डायनामिक अपलोड कार्ड्स यहां जुड़ेंगे -->
+        </div>
+    </section>
         </div>
     </section>
 
